@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaPods wireless earbuds — your world, your sound.">
+  <title>NovaPods | Your World. Your Sound.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { violet: '#7055E8', ink: '#17152B', mist: '#F5F3FC', lime: '#C9F36B' }
+    }}};
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-ink">
+<header class="sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur">
+  <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4" aria-label="Main navigation">
+    <a href="#home" class="text-2xl font-black">nova<span class="text-violet">.</span></a>
+    <button id="menu-toggle" class="rounded-lg border px-3 py-2 md:hidden" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul id="nav-links" class="hidden items-center gap-8 text-sm font-semibold md:flex">
+      <li><a class="nav-link" href="#features">Features</a></li><li><a class="nav-link" href="#about">About</a></li>
+      <li><a class="nav-link" href="#pricing">Pricing</a></li><li><a class="rounded-full bg-ink px-5 py-3 text-white hover:bg-violet" href="#contact">Get yours</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-28">
+    <div>
+      <p class="mb-5 inline-block rounded-full bg-violet/10 px-4 py-2 text-xs font-bold uppercase tracking-widest text-violet">Introducing NovaPods</p>
+      <h1 class="text-5xl font-black leading-tight tracking-tight md:text-7xl">Your world.<br><span class="text-violet">Your sound.</span></h1>
+      <p class="mt-6 max-w-lg text-lg leading-8 text-slate-600">Big, beautiful sound that keeps up with every part of your day. Tune in, switch off the noise, and move your way.</p>
+      <div class="mt-9 flex flex-wrap gap-4"><a href="#pricing" class="rounded-full bg-violet px-7 py-4 font-bold text-white shadow-lg hover:-translate-y-1">Explore NovaPods</a><a href="#features" class="rounded-full border border-slate-300 px-7 py-4 font-bold hover:border-violet hover:text-violet">Discover features</a></div>
+      <div class="mt-12 flex gap-8 text-sm text-slate-500"><div><b class="block text-2xl text-ink">30h</b>Battery life</div><div><b class="block text-2xl text-ink">24dB</b>Noise reduction</div><div><b class="block text-2xl text-ink">IPX5</b>Splash resistant</div></div>
+    </div>
+    <div class="product-stage relative flex h-96 items-center justify-center rounded-[2rem]">
+      <div class="glow"></div><div class="earbud-case"><div class="lid"></div><div class="case-body"><span></span></div></div>
+      <div class="absolute bottom-6 right-6 rounded-xl bg-white px-5 py-3 shadow-xl"><small class="block uppercase tracking-widest text-slate-400">Designed for life</small><b>Pure freedom.</b></div>
+    </div>
+  </div>
+</section>
+<section id="features" class="bg-mist py-24"><div class="mx-auto max-w-7xl px-6">
+  <div class="mx-auto mb-14 max-w-2xl text-center"><p class="font-bold uppercase tracking-widest text-violet">Why NovaPods</p><h2 class="mt-4 text-4xl font-black md:text-5xl">Small details. Big difference.</h2><p class="mt-5 leading-7 text-slate-600">Everything you need for a better listening experience, thoughtfully brought together.</p></div>
+  <div class="grid gap-6 md:grid-cols-3">
+    <article class="feature-card"><span>♫</span><h3>Immersive audio</h3><p>Balanced sound and rich bass make your favourite music feel closer than ever.</p></article>
+    <article class="feature-card"><span>◉</span><h3>Focus mode</h3><p>Reduce everyday background noise and give your attention to what matters.</p></article>
+    <article class="feature-card"><span>↗</span><h3>All-day comfort</h3><p>A lightweight fit and pocket-sized case are ready for everyday adventures.</p></article>
+  </div>
+</div></section>
+<section id="about" class="py-24"><div class="mx-auto grid max-w-7xl items-center gap-14 px-6 md:grid-cols-2">
+  <div class="story-art flex min-h-80 items-center justify-center rounded-[2rem]"><div class="record">N</div></div>
+  <div><p class="font-bold uppercase tracking-widest text-violet">Made to move</p><h2 class="mt-4 text-4xl font-black md:text-5xl">Soundtrack every moment.</h2><p class="mt-6 leading-8 text-slate-600">From the first song in the morning to the final podcast at night, NovaPods make listening simple. Connect quickly, enjoy dependable battery life, and take your sound wherever the day leads.</p>
+  <ul class="mt-8 space-y-4 font-semibold"><li>✓ &nbsp; Quick Bluetooth pairing</li><li>✓ &nbsp; Clear calls with built-in microphones</li><li>✓ &nbsp; Compact charging case included</li></ul></div>
+</div></section>
+<section id="pricing" class="bg-ink py-24 text-white"><div class="mx-auto max-w-7xl px-6">
+  <div class="mb-12 text-center"><p class="font-bold uppercase tracking-widest text-lime">Simple pricing</p><h2 class="mt-4 text-4xl font-black md:text-5xl">Choose your sound.</h2><p class="mt-4 text-slate-300">One great listening experience, with an option for every budget.</p></div>
+  <div class="overflow-x-auto rounded-2xl border border-white/15"><table class="w-full min-w-[560px] text-left"><caption class="sr-only">NovaPods pricing comparison</caption>
+    <thead class="bg-white/10"><tr><th class="p-5">Plan</th><th class="p-5">What's included</th><th class="p-5">Price</th><th class="p-5"> </th></tr></thead>
+    <tbody><tr class="border-t border-white/10"><th class="p-5">NovaPods Lite</th><td class="p-5 text-slate-300">Everyday audio, 20h battery</td><td class="p-5 font-bold">$39</td><td class="p-5"><a class="table-link" href="#contact">Choose</a></td></tr>
+    <tr class="border-t border-white/10 bg-white/5"><th class="p-5">NovaPods Plus</th><td class="p-5 text-slate-300">Focus mode, 30h battery</td><td class="p-5 font-bold">$59</td><td class="p-5"><a class="table-link" href="#contact">Choose</a></td></tr>
+    <tr class="border-t border-white/10"><th class="p-5">NovaPods Max</th><td class="p-5 text-slate-300">Premium audio, 40h battery</td><td class="p-5 font-bold">$79</td><td class="p-5"><a class="table-link" href="#contact">Choose</a></td></tr></tbody>
+  </table></div><p class="mt-4 text-center text-xs text-slate-400">Prices and product specifications are fictional sample content.</p>
+</div></section>
+<section id="contact" class="bg-mist py-24"><div class="mx-auto grid max-w-7xl gap-12 px-6 md:grid-cols-2">
+  <div><p class="font-bold uppercase tracking-widest text-violet">Get in touch</p><h2 class="mt-4 text-4xl font-black md:text-5xl">Let's find your sound.</h2><p class="mt-5 max-w-md leading-7 text-slate-600">Have a question about NovaPods? Send us a message.</p><p class="mt-8 font-semibold">hello@novapods.example</p></div>
+  <form id="contact-form" class="rounded-3xl bg-white p-7 shadow-xl md:p-9"><div class="grid gap-5 sm:grid-cols-2"><div><label for="name">Your name</label><input id="name" name="name" required placeholder="Name"></div><div><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div></div>
+  <div class="mt-5"><label for="plan">I'm interested in</label><select id="plan" required><option value="">Choose a plan</option><option>NovaPods Lite</option><option>NovaPods Plus</option><option>NovaPods Max</option><option>General question</option></select></div>
+  <div class="mt-5"><label for="message">Message</label><textarea id="message" rows="4" required placeholder="Write your message..."></textarea></div>
+  <button class="mt-6 w-full rounded-full bg-violet px-6 py-4 font-bold text-white hover:bg-ink" type="submit">Send message</button><p id="form-message" class="mt-4 text-sm text-violet" role="status" aria-live="polite"></p></form>
+</div></section>
+</main>
+<footer class="flex flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-slate-500 md:flex-row"><b class="text-xl text-ink">nova<span class="text-violet">.</span></b><p>© 2026 NovaPods. Student landing page project.</p><a href="#home" class="font-semibold text-ink">Back to top ↑</a></footer>
+<script src="script.js"></script>
+</body></html>
